@@ -1,0 +1,3 @@
+[submodule "Bilibili-AI-Favorites-Organizer"]
+	path = userscript
+	url = https://github.com/alex241728/Bilibili-AI-Favorites-Organizer.git
